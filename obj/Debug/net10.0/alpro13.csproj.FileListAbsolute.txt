@@ -1,0 +1,14 @@
+C:\Users\Davina\Documents\alpro13\bin\Debug\net10.0\alpro13.exe
+C:\Users\Davina\Documents\alpro13\bin\Debug\net10.0\alpro13.deps.json
+C:\Users\Davina\Documents\alpro13\bin\Debug\net10.0\alpro13.runtimeconfig.json
+C:\Users\Davina\Documents\alpro13\bin\Debug\net10.0\alpro13.dll
+C:\Users\Davina\Documents\alpro13\bin\Debug\net10.0\alpro13.pdb
+C:\Users\Davina\Documents\alpro13\obj\Debug\net10.0\alpro13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Davina\Documents\alpro13\obj\Debug\net10.0\alpro13.AssemblyInfoInputs.cache
+C:\Users\Davina\Documents\alpro13\obj\Debug\net10.0\alpro13.AssemblyInfo.cs
+C:\Users\Davina\Documents\alpro13\obj\Debug\net10.0\alpro13.csproj.CoreCompileInputs.cache
+C:\Users\Davina\Documents\alpro13\obj\Debug\net10.0\alpro13.dll
+C:\Users\Davina\Documents\alpro13\obj\Debug\net10.0\refint\alpro13.dll
+C:\Users\Davina\Documents\alpro13\obj\Debug\net10.0\alpro13.pdb
+C:\Users\Davina\Documents\alpro13\obj\Debug\net10.0\alpro13.genruntimeconfig.cache
+C:\Users\Davina\Documents\alpro13\obj\Debug\net10.0\ref\alpro13.dll
